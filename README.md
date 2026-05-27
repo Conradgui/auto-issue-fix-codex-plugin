@@ -29,7 +29,7 @@ Auto Issue Fix Codex Plugin 的产品目标是：**把 AI 修 issue 从一次性
 
 | 能力 | 产品价值 | 风险控制 |
 | --- | --- | --- |
-| Dry-run preview | 在没有 GitHub 副作用的情况下预览修复计划和证据结构。 | 不 clone、不 push、不创建 PR。 |
+| Dry-run preview | 在没有 GitHub 的情况下预览修复计划和证据结构。 | 不 clone、不 push、不创建 PR。 |
 | Review-gated execution | 让 agent 执行真实修复，但在高风险节点暂停。 | commit、push、PR 前保留人工确认点。 |
 | Draft-auto PR | 在自动审查门通过后创建 draft PR。 | PR 永远是 draft，失败时生成 fallback evidence。 |
 | Evidence package | 每次运行留下可审计记录。 | 支持复盘、交接、面试展示和维护者 review。 |
