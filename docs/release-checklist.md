@@ -7,7 +7,10 @@ Run this checklist before pushing plugin `main`.
 ```powershell
 uv sync
 python scripts/doctor.py
-python scripts/auto_issue_fix.py --repo owner/name --issue 123 --dry-run --evidence-dir tmp/evidence-smoke --workspace-root .
+$smokeWorkspace = Join-Path $env:TEMP "auto-issue-fix-plugin-smoke-workspace"
+$smokeEvidence = Join-Path $env:TEMP "auto-issue-fix-plugin-smoke-evidence"
+New-Item -ItemType Directory -Force -Path $smokeWorkspace | Out-Null
+python scripts/auto_issue_fix.py --repo owner/name --issue 123 --dry-run --evidence-dir $smokeEvidence --workspace-root $smokeWorkspace
 python -m pytest tests/test_plugin_adapter.py -q
 python -m pytest vendor/repo-harness/tests/test_auto_issue_fix.py -q
 python -m pytest vendor/repo-harness/tests/test_provider_config_acceptance.py -q
