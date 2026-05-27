@@ -32,7 +32,7 @@
     "termsOfServiceURL": "https://github.com/Conradgui/auto-issue-fix-codex-plugin",
     "defaultPrompt": [
       "Preview an Auto Issue Fix evidence run.",
-      "Prepare a live run for a repo I am authorized to change.",
+      "Prepare a live run for a repo I can push to and open PRs in.",
       "Check whether Auto Issue Fix is configured."
     ],
     "brandColor": "#2563EB"

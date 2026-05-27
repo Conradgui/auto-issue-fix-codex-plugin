@@ -47,4 +47,5 @@ Pop-Location
 - Full regression passes, or any unrelated known issue is explicitly reviewed and accepted before release.
 - Final code review has no P0 or P1 findings.
 - README and skill examples match the actual repository URL and live safety semantics.
-- `vendor/REPO_HARNESS_SOURCE.txt` records the synced upstream commit SHA.
+- `vendor/REPO_HARNESS_SOURCE.txt` records the upstream URL, branch, commit SHA, sync date, and subtree prefix.
+- `git ls-remote repo-harness refs/heads/main` matches the recorded upstream commit SHA for a fresh sync release, or the release notes explain why the plugin intentionally pins an older snapshot.

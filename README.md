@@ -18,6 +18,13 @@ https://github.com/Conradgui/auto-issue-fix-codex-plugin.git
 
 The plugin manifest is `.codex-plugin/plugin.json`, and the skill entrypoint is `skills/auto-issue-fix/SKILL.md`.
 
+After install, ask Codex to use the Auto Issue Fix plugin for a dry-run preview first. Then verify setup from the target workspace:
+
+```powershell
+python <plugin-root>\scripts\doctor.py
+python <plugin-root>\scripts\auto_issue_fix.py --repo owner/name --issue 123 --dry-run
+```
+
 ## Usage
 
 For local development or manual testing, install the Python dev environment first:
@@ -41,7 +48,7 @@ python <plugin-root>\scripts\auto_issue_fix.py --repo owner/name --issue 123 --m
 Run setup diagnostics:
 
 ```powershell
-python scripts/doctor.py
+python <plugin-root>\scripts\doctor.py
 ```
 
 ## Evidence

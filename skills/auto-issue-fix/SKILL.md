@@ -24,7 +24,7 @@ python <plugin-root>\scripts\auto_issue_fix.py --repo owner/name --issue 123 --m
 3. Run diagnostics when setup is unclear:
 
 ```powershell
-python scripts/doctor.py
+python <plugin-root>\scripts\doctor.py
 ```
 
 ## Safety Rules
