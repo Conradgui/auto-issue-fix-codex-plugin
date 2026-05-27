@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+uv.lock
+
+# Packaging
+*.egg-info/
+build/
+dist/
+
+# Test and lint caches
+.pytest_cache/
+.pytest-temp*/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Temporary files
+.mini-coding-agent
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Local scratch space
+tmp/
+tmp-workspaces/
+.worktrees/
+.repo-harness/
+artifacts/
+readme_intro_locked/
+
+# Local docs not intended for publication
+docs/local/
+
+# OS files
+.DS_Store
+
+# Packaging metadata
+repo_harness.egg-info/
