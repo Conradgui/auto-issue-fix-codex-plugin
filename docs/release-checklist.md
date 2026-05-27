@@ -7,7 +7,7 @@ Run this checklist before pushing plugin `main`.
 ```powershell
 uv sync
 python scripts/doctor.py
-python scripts/auto_issue_fix.py --repo owner/name --issue 123 --dry-run --evidence-dir tmp/evidence-smoke
+python scripts/auto_issue_fix.py --repo owner/name --issue 123 --dry-run --evidence-dir tmp/evidence-smoke --workspace-root .
 python -m pytest tests/test_plugin_adapter.py -q
 python -m pytest vendor/repo-harness/tests/test_auto_issue_fix.py -q
 python -m pytest vendor/repo-harness/tests/test_provider_config_acceptance.py -q
@@ -33,6 +33,9 @@ The plugin-maintained sensitive scan must have zero hits. Vendored RepoHarness t
 
 ```powershell
 python -m pytest
+Push-Location vendor/repo-harness
+python -m pytest
+Pop-Location
 ```
 
 ## Publish Gate
@@ -44,3 +47,4 @@ python -m pytest
 - Full regression passes, or any unrelated known issue is explicitly reviewed and accepted before release.
 - Final code review has no P0 or P1 findings.
 - README and skill examples match the actual repository URL and live safety semantics.
+- `vendor/REPO_HARNESS_SOURCE.txt` records the synced upstream commit SHA.

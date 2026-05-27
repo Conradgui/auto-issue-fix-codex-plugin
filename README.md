@@ -26,16 +26,16 @@ For local development or manual testing, install the Python dev environment firs
 uv sync
 ```
 
-Start with a dry-run preview. It creates evidence but does not clone, push, or create a PR:
+Start with a dry-run preview. It creates evidence but does not clone, push, or create a PR. Run the adapter from the target workspace, or pass `--workspace-root <target-workspace>` explicitly:
 
 ```powershell
-python scripts/auto_issue_fix.py --repo owner/name --issue 123 --dry-run
+python <plugin-root>\scripts\auto_issue_fix.py --repo owner/name --issue 123 --dry-run
 ```
 
-Live draft PR automation requires explicit maintainer authorization:
+Live draft PR automation may clone the repository, modify files, run tests, push a branch, and open a draft PR. Use it only after the user confirms: "I am authorized to push branches and open PRs in `owner/name`."
 
 ```powershell
-python scripts/auto_issue_fix.py --repo owner/name --issue 123 --mode draft-auto --test-command "python -m pytest -q" --confirm-maintainer-access
+python <plugin-root>\scripts\auto_issue_fix.py --repo owner/name --issue 123 --mode draft-auto --test-command "python -m pytest -q" --confirm-maintainer-access
 ```
 
 Run setup diagnostics:
