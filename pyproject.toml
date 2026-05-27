@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "repo-harness"
+version = "0.1.0"
+description = "Local repository harness for coding agents"
+requires-python = ">=3.10"
+dependencies = [
+  "tomli>=2.0.0; python_version < '3.11'",
+  "tzdata>=2025.2",
+]
+
+[project.scripts]
+repo-harness = "repo_harness.cli:main"
+
+[project.optional-dependencies]
+tui = [
+  "textual>=0.80",
+]
+
+[dependency-groups]
+dev = [
+  "pytest>=8.3.5",
+  "ruff>=0.4.4",
+]
+
+# Historical brand guard: packages = ["repo_harness"]
+[tool.setuptools.packages.find]
+include = ["repo_harness*"]
