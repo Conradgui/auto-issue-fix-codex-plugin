@@ -68,6 +68,20 @@ def test_adapter_rejects_plugin_root_without_workspace_root(tmp_path):
     assert "--workspace-root <target-workspace>" in completed.stderr
 
 
+def test_adapter_help_works_from_plugin_root():
+    completed = subprocess.run(
+        [sys.executable, str(ADAPTER), "--help"],
+        cwd=ROOT,
+        text=True,
+        stdout=subprocess.PIPE,
+        stderr=subprocess.PIPE,
+        check=False,
+    )
+
+    assert completed.returncode == 0, completed.stderr + completed.stdout
+    assert "repo-harness auto-issue-fix" in completed.stdout
+
+
 def test_adapter_dry_run_writes_standard_evidence(tmp_path):
     evidence_dir = tmp_path / "evidence"
     workspace_root = tmp_path / "workspace"

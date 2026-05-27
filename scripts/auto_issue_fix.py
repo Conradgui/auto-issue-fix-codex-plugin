@@ -32,6 +32,8 @@ def _has_option(argv: list[str], option: str) -> bool:
 
 def normalize_argv_workspace(argv: list[str], root: Path | None = None, cwd: Path | None = None) -> list[str]:
     args = list(argv)
+    if "-h" in args or "--help" in args:
+        return args
     if _has_option(args, "--workspace-root"):
         return args
     root = (root or plugin_root()).resolve()
