@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "auto-issue-fix-codex-plugin"
+version = "0.1.0"
+description = "Codex plugin for governed RepoHarness Auto Issue Fix workflows"
+requires-python = ">=3.10"
+dependencies = [
+  "tomli>=2.0.0; python_version < '3.11'",
+  "tzdata>=2025.2",
+]
+
+[dependency-groups]
+dev = [
+  "pytest>=8.3.5",
+  "ruff>=0.4.4",
+]
+
+[tool.pytest.ini_options]
+testpaths = [
+  "tests",
+  "vendor/repo-harness/tests",
+]

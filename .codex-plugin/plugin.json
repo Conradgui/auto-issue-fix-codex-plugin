@@ -1,0 +1,40 @@
+{
+  "name": "auto-issue-fix-codex-plugin",
+  "version": "0.1.0",
+  "description": "Codex plugin for governed Auto Issue Fix workflows.",
+  "author": {
+    "name": "Conradgui",
+    "email": "275607844+Conradgui@users.noreply.github.com",
+    "url": "https://github.com/Conradgui"
+  },
+  "homepage": "https://github.com/Conradgui/auto-issue-fix-codex-plugin",
+  "repository": "https://github.com/Conradgui/auto-issue-fix-codex-plugin",
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "auto-issue-fix",
+    "repo-harness",
+    "github"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Auto Issue Fix",
+    "shortDescription": "Turn GitHub issues into reviewed draft PR evidence.",
+    "longDescription": "Run RepoHarness Auto Issue Fix from Codex using a vendored RepoHarness snapshot, with dry-run evidence, review gates, maintainer access confirmation, tests, and draft PR creation.",
+    "developerName": "Conradgui",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/Conradgui/auto-issue-fix-codex-plugin",
+    "privacyPolicyURL": "https://github.com/Conradgui/auto-issue-fix-codex-plugin",
+    "termsOfServiceURL": "https://github.com/Conradgui/auto-issue-fix-codex-plugin",
+    "defaultPrompt": [
+      "Preview an Auto Issue Fix evidence run.",
+      "Run Auto Issue Fix for a maintained repository.",
+      "Check whether Auto Issue Fix is configured."
+    ],
+    "brandColor": "#2563EB"
+  }
+}
