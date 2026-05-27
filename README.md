@@ -32,7 +32,7 @@ Auto Issue Fix Codex Plugin 的产品目标是：**把 AI 修 issue 从一次性
 | Dry-run preview | 在没有 GitHub 的情况下预览修复计划和证据结构。 | 不 clone、不 push、不创建 PR。 |
 | Review-gated execution | 让 agent 执行真实修复，但在高风险节点暂停。 | commit、push、PR 前保留人工确认点。 |
 | Draft-auto PR | 在自动审查门通过后创建 draft PR。 | PR 永远是 draft，失败时生成 fallback evidence。 |
-| Evidence package | 每次运行留下可审计记录。 | 支持复盘、交接、面试展示和维护者 review。 |
+| Evidence package | 每次运行留下可审计记录。 | 支持复盘、交接和维护者 review。 |
 | Vendored runtime | 插件自带已验证的 RepoHarness snapshot。 | 不依赖用户本机全局 `repo-harness`，降低环境漂移。 |
 
 标准 evidence 包括：
@@ -210,14 +210,14 @@ git subtree pull --prefix vendor/repo-harness repo-harness main --squash
 docs/syncing-repo-harness.md
 ```
 
-## 这个项目展示了什么
+## 设计取舍
 
-从 AI 产品经理视角，这个项目重点展示的不是“我让 AI 写了代码”，而是：
+这个插件的设计重点放在几个取舍上：
 
-- 如何把 AI coding capability 包装成可安装、可维护、可升级的 plugin product。
-- 如何为高风险 agent action 设计 dry-run、review-gated、draft-auto 三种模式。
-- 如何把 evidence、fallback、checkpoint、maintainer trust 变成产品要求，而不是事后补丁。
-- 如何在快速迭代的 core runtime 和稳定分发的 plugin repo 之间设计边界。
-- 如何把 focused tests、full regression、subagent review 和 release gate 组合成质量闭环。
+- 将 AI coding capability 封装成可安装、可维护、可升级的 plugin product。
+- 为高风险 agent action 区分 dry-run、review-gated、draft-auto 三种模式。
+- 把 evidence、fallback、checkpoint、maintainer trust 作为一等设计对象，而不是事后补丁。
+- 在快速迭代的 core runtime 和稳定分发的 plugin repo 之间保持边界。
+- 用 focused tests、full regression、subagent review 和 release gate 组成质量闭环。
 
 目标不是让 AI 修 issue 看起来“很神奇”，而是让它在真实工程环境里足够可信、可控、可复盘。
