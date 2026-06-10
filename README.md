@@ -166,13 +166,12 @@ Codex Plugin
 
 ```text
 plugin adapter tests: 7 passed
-vendored Auto Issue Fix focused tests: 66 passed
-vendored RepoHarness full regression: 310 passed, 1 skipped
+vendored Auto Issue Fix focused tests: 40 passed
+vendored RepoHarness full regression: 317 passed, 1 skipped (18 upstream doc-test failures)
 plugin manifest validation: passed
 ruff: passed
 git diff --check: passed
 plugin-maintained sensitive scan: zero hits
-subagent code review: P0/P1 cleared
 ```
 
 Release checklist:
@@ -187,6 +186,7 @@ docs/release-checklist.md
 
 ```text
 https://github.com/Conradgui/repo-harness.git
+synced at commit: acfca8a (2026-06-01)
 ```
 
 同步命令：
