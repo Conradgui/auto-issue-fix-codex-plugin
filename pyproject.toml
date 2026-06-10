@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "auto-issue-fix-codex-plugin"
-version = "0.1.0"
+version = "0.2.0"
 description = "Codex plugin for governed RepoHarness Auto Issue Fix workflows"
 requires-python = ">=3.10"
 dependencies = [

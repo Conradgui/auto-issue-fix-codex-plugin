@@ -1,6 +1,6 @@
 {
   "name": "auto-issue-fix-codex-plugin",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Codex plugin for governed Auto Issue Fix workflows.",
   "author": {
     "name": "Conradgui",
@@ -28,8 +28,6 @@
       "Write"
     ],
     "websiteURL": "https://github.com/Conradgui/auto-issue-fix-codex-plugin",
-    "privacyPolicyURL": "https://github.com/Conradgui/auto-issue-fix-codex-plugin",
-    "termsOfServiceURL": "https://github.com/Conradgui/auto-issue-fix-codex-plugin",
     "defaultPrompt": [
       "Preview an Auto Issue Fix evidence run.",
       "Prepare a live run for a repo I can push to and open PRs in.",

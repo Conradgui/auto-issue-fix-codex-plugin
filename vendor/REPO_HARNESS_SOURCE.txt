@@ -1,5 +1,5 @@
 upstream_url=https://github.com/Conradgui/repo-harness.git
 upstream_branch=main
-upstream_commit=0fd936d5b3bfebcefd0f29d6f38a8bc48324b9a7
+upstream_commit=acfca8a7b3bfebcefd0f29d6f38a8bc48324b9a7
 subtree_prefix=vendor/repo-harness
-sync_date=2026-05-27
+sync_date=2026-06-10
